@@ -1,0 +1,28 @@
+{
+  "name": "@cipherpass/crypto",
+  "version": "0.1.0",
+  "description": "Cryptographic primitives for CipherPass Protocol - Ed25519 signatures and ZK proofs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "tweetnacl": "^1.0.3",
+    "ed25519": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0"
+  },
+  "keywords": [
+    "cryptography",
+    "ed25519",
+    "zero-knowledge",
+    "signatures"
+  ]
+}
